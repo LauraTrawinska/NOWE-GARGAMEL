@@ -39,7 +39,7 @@ Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źró
 ### 4. Jednostka analizy
 *Cały tekst czy fragment?*
 
-[Komentarze]
+Komentarze
 
 ### 5. Karta kodowa
 *Pola, kategorie, definicje.*
@@ -57,7 +57,7 @@ Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źró
 ### 7. Wizualizacja
 *Jaki wykres odpowie na pytanie?*
 
-[Jeden wykres, jedno pytanie.]
+Kilka wykresów koołowych
 
 ### 8. Analiza i porównania
 *Z czym porównam? Co policzę zwykłym liczeniem słów?*
