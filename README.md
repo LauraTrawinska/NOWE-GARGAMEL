@@ -32,13 +32,14 @@ Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źró
 
 | Źródło | Co z niego bierzemy | Ile tekstów | Regulamin / prawo sprawdzone? |
 |---|---|---|---|
-| [np. Wolne Lektury] | [tekst powieści] | [1] | [tak, domena publiczna] |
-| | | | |
+| https://www.youtube.com/watch?v=xXX0fDj8RYM | Komentarze | Wszystkie | tak, domena publiczna |
+| https://www.youtube.com/watch?v=vEnBuQdZ6uw | Komentarze | Wszystkie | tak, domena publiczna |
+| https://www.youtube.com/watch?v=SHcPGOVyBm0 | Komentarze | Wszystkie | tak, domena publiczna |
 
 ### 4. Jednostka analizy
 *Cały tekst czy fragment?*
 
-[Np. scena, rozdział, akapit, komentarz, recenzja.]
+[Komentarze]
 
 ### 5. Karta kodowa
 *Pola, kategorie, definicje.*
