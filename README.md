@@ -13,8 +13,6 @@
 
 ## Karta projektu
 
-Wypełniajcie kartę na bieżąco. Pola 1–4 przygotowujecie na start, resztę uzupełniacie w trakcie pracy.
-
 ### 1. Zjawisko i pytanie badawcze
 W jaki sposób odbiorcy w sekcji komentarzy na kanale YouTube GargamelVlog reagują na kontrowersje wokół autora oraz jak zmienia się ich nastawienie i narracja w obliczu kryzysów wizerunkowych?
 Jakie dominujące strategie komunikacyjne i reakcje emocjonalne (np. obrona, krytyka, bojkot, ironia) występują w komentarzach użytkowników w odniesieniu do zarzutów kierowanych wobec twórcy?
