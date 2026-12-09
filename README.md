@@ -1,8 +1,8 @@
-# [Tytuł projektu]
+# [Analiza komentarzy pod treściami konta na youtube GargamelVlog w związku z przejawianymi kontrowersjami autora]
 
-**Zespół:** [imię i nazwisko], [imię i nazwisko]
+**Zespół:** [Laura Trawińska], [Patryk Latko]
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
-**Strona projektu:** [adres z GitHub Pages, np. https://nazwa-konta.github.io/nazwa-repozytorium/]
+**Strona projektu:** [https://github.com/LauraTrawinska/NOWE-GARGAMEL]
 
 > [!NOTE]
 > **Na laboratorium:** instrukcje krok po kroku są w [podręczniku laboratorium](docs/podrecznik/README.md).
