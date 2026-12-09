@@ -16,14 +16,12 @@
 Wypełniajcie kartę na bieżąco. Pola 1–4 przygotowujecie na start, resztę uzupełniacie w trakcie pracy.
 
 ### 1. Zjawisko i pytanie badawcze
-*O co pytam?*
-
-[Wpisz jedno główne pytanie badawcze i jedno lub dwa pytania pomocnicze.]
+W jaki sposób odbiorcy w sekcji komentarzy na kanale YouTube GargamelVlog reagują na kontrowersje wokół autora oraz jak zmienia się ich nastawienie i narracja w obliczu kryzysów wizerunkowych?
+Jakie dominujące strategie komunikacyjne i reakcje emocjonalne (np. obrona, krytyka, bojkot, ironia) występują w komentarzach użytkowników w odniesieniu do zarzutów kierowanych wobec twórcy?
+W jaki sposób kontrowersje wpływają na dynamikę dyskusji oraz aktywność społeczności pod materiałami opublikowanymi zarówno przed wybuchem kryzysu, jak i w jego trakcie?
 
 ### 2. Pojęcie lub teoria
-*Co oświetli wynik?*
-
-[Np. horyzont oczekiwań, wspólnoty interpretacyjne, kapitał kulturowy, ramowanie, teoria adaptacji.]
+Kultura uczestnictwa, kryzys wizerunkowy, cancel culture, zarządzanie wrażeniem, strategie naprawcze wizerunku, analiza sentymentu, mowa nienawiści
 
 ### 3. Źródło tekstów
 *Skąd, ile i czy wolno pobrać?*
