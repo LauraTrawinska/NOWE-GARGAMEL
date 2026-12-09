@@ -22,7 +22,6 @@ W jaki sposób kontrowersje wpływają na dynamikę dyskusji oraz aktywność sp
 Kultura uczestnictwa, kryzys wizerunkowy, cancel culture, zarządzanie wrażeniem, strategie naprawcze wizerunku, analiza sentymentu, mowa nienawiści
 
 ### 3. Źródło tekstów
-*Skąd, ile i czy wolno pobrać?*
 
 Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źródła](prompts/karta_zrodla_szablon.md) do sprawdzenia. Jak pobrać: [przepisy](docs/przepisy/README.md) (plik, API, YouTube, scraping).
 
@@ -33,12 +32,10 @@ Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źró
 | https://www.youtube.com/watch?v=SHcPGOVyBm0 | Komentarze | Wszystkie | tak, domena publiczna |
 
 ### 4. Jednostka analizy
-*Cały tekst czy fragment?*
 
 Komentarze
 
 ### 5. Karta kodowa
-*Pola, kategorie, definicje.*
 
 | Pole | Wartości | Definicja |
 |---|---|---|
@@ -46,28 +43,26 @@ Komentarze
 | evidence_quote | dosłowny cytat | fragment, na którym model oparł decyzję |
 
 ### 6. Walidacja
-*Ile tekstów sprawdzę ręcznie?*
 
-[Np. losowa próba 50 tekstów kodowana ręcznie bez patrzenia na wynik modelu; procent zgodności i kappa Cohena.]
+losowa próba 50 komentarzy kodowana ręcznie bez patrzenia na wynik modelu; procent zgodności i kappa Cohena.
 
 ### 7. Wizualizacja
-*Jaki wykres odpowie na pytanie?*
 
-Kilka wykresów koołowych
+Wykresy koołowe i słupkowe. Wykresy liniowe wizualizujące trendy.
 
 ### 8. Analiza i porównania
 *Z czym porównam? Co policzę zwykłym liczeniem słów?*
 
-[Np. epoki, wersje, postaci; Korpusomat.]
+Z innymi komentarzami. Policzone przez liczbę wcześniej ustalonych słów kluczowych.
 
 ### 9. Etyka i prawo
 *Dane osobowe, prawa autorskie, wybór modelu.*
 
-[Np. pseudonimizacja nicków, krótkie cytaty na stronie, surowe dane poza repozytorium.]
+Nicki użytkowników, jeżeli nicki będą zawierać jakieś dane osobowe wykorzystanie zostaną neutralna nazwa.
 
 ### 10. Czego ten projekt nie powie?
 
-[Granice: kogo nie obejmują dane, czego nie widzi metoda.]
+Przedziałów wiekowych, lokalizacji użytkowników.
 
 ---
 
@@ -77,7 +72,7 @@ Zapisujcie tu każdą decyzję, która wpływa na wynik: definicję sceny, spos�
 
 | Data | Decyzja | Dlaczego |
 |---|---|---|
-| [rrrr-mm-dd] | [np. rozdział powieści liczymy jako jedną scenę] | [w powieści nie ma scen jak w scenariuszu] |
+| - | - | - |
 
 ---
 
