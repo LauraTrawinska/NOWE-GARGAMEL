@@ -1,6 +1,6 @@
 # [Analiza komentarzy pod treściami konta na youtube GargamelVlog w związku z przejawianymi kontrowersjami autora]
 
-**Zespół:** [Laura Trawińska], [Patryk Latko]
+**Zespół:** Laura Trawińska, Patryk Latko
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
 **Strona projektu:** [https://github.com/LauraTrawinska/NOWE-GARGAMEL]
 
