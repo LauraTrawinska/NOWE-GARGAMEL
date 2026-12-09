@@ -39,8 +39,7 @@ Komentarze
 
 | Pole | Wartości | Definicja |
 |---|---|---|
-| [np. blame] | [Wokulski / Izabela / obie strony / społeczeństwo / brak] | [komu tekst przypisuje winę] |
-| evidence_quote | dosłowny cytat | fragment, na którym model oparł decyzję |
+| - | - | - |
 
 ### 6. Walidacja
 
